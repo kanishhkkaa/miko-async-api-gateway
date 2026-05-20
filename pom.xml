@@ -46,5 +46,11 @@
             <version>${vertx.version}</version>
             <scope>test</scope>
         </dependency>
+        <!-- for circuit dreaker -->
+        <dependency>
+            <groupId>io.vertx</groupId>
+            <artifactId>vertx-circuit-breaker</artifactId>
+            <version>${vertx.version}</version>
+        </dependency>
     </dependencies>
 </project>
